@@ -1,0 +1,12 @@
+<script setup>
+import Header from "./components/Header.vue";
+import Footer from "./components/Footer.vue";
+import Toast from "./components/Toast.vue";
+</script>
+
+<template>
+  <Header />
+  <router-view />
+  <Toast />
+  <Footer />
+</template>
